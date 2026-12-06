@@ -8,3 +8,7 @@ identified all the letters of the missing word.
 In this Implementation we intend to make this a multiplayer game, where one person can 
 give the word to be guessed along with a hint for that word, and the other player has to Guess 
 the word using the hint Provided in the given number of attempts.
+
+---
+
+Built by **[Pranav H](https://pranav-nexus.github.io/)** — [Portfolio](https://pranav-nexus.github.io/)
